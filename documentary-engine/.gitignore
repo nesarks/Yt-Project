@@ -1,0 +1,20 @@
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.DS_Store
+.env
+.env.local
+.venv/
+venv/
+node_modules/
+projects/*/output/*
+*.mp3
+*.mp4
+*.wav
+
+# Staged narration audio copied into the Remotion public/ folder for
+# rendering (already covered by *.mp3/*.wav above; listed explicitly so
+# intent survives even if the blanket rules above are ever narrowed).
+remotion-project/public/*.mp3
+remotion-project/public/*.wav
